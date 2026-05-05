@@ -1,0 +1,35 @@
+.qq{
+    text-align: center;
+}
+button{
+    position: relative;
+    left: 80px;
+    bottom: 10px;
+}
+.ww{
+    border: 5px solid black;
+    width: 200px;
+    height: 200px;
+}
+.ss{
+    border: 5px solid black;
+    width: 200px;
+    height: 200px;
+    position: relative;
+    margin-left:1000px;
+    bottom: 200px;
+}
+.dd{
+    border: 5px solid black;
+    width: 200px;
+    height: 200px;
+    top: 30px;
+}
+.xx{
+   border: 5px solid black;
+    width: 200px;
+    height: 200px;
+    position: relative;
+    margin-left:1000px;
+    bottom: 200px;
+}
